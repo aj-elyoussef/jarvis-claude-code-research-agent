@@ -16,7 +16,7 @@ A local, file-system-integrated research workspace built for **Claude Code** and
 
 ## Quick Start (PowerShell)
 ```powershell
-git clone https://github.com/YOUR_USERNAME/jarvis-claude-code-research-agent.git
+git clone https://github.com/aj-elyoussef/jarvis-claude-code-research-agent.git
 cd jarvis-claude-code-research-agent
 .\setup.ps1
 claude

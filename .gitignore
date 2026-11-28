@@ -1,0 +1,11 @@
+# Ignore local research PDFs and generated reports so private notes stay local
+library/*
+!library/.gitkeep
+
+output/*
+!output/.gitkeep
+
+# Environment and OS files
+.env
+.DS_Store
+Thumbs.db
